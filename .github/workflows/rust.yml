@@ -74,7 +74,7 @@ jobs:
           toolchain: ${{ matrix.rust }}
 
       - name: Run tests
-        uses: clechasseur/rs-cargo@v5.1.2
+        uses: clechasseur/rs-cargo@v5.1.3
         with:
           command: test
           args: --all --no-fail-fast
